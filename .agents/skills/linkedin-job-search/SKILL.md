@@ -1,6 +1,6 @@
 ---
 name: linkedin-job-search
-description: Search LinkedIn Jobs (in the desktop app's built-in browser, falling back to the user's logged-in Chrome) for roles that fit their Job-Thesis.md and master resume, score them, and add new ones to the tracker's Screening column. Use when asked to "search LinkedIn for jobs", "find new roles on LinkedIn", or when the outreach-prep task runs. Read-only on LinkedIn; complements job-scrub, which searches public boards.
+description: Search LinkedIn Jobs (in the desktop app's built-in browser) for roles that fit their Job-Thesis.md and master resume, score them, and add new ones to the tracker's Screening column. Use when asked to "search LinkedIn for jobs", "find new roles on LinkedIn", or when the outreach-prep task runs. Read-only on LinkedIn; complements job-scrub, which searches public boards.
 ---
 
 # LinkedIn job search
@@ -18,7 +18,7 @@ Read `Job-Thesis.md` and `Resume/Master-Resume.md`. From the thesis, you need:
 
 ## 2. Search
 
-Open LinkedIn Jobs searches in the browser (built-in first, Chrome as fallback; see Outreach-Rules.md), one query at a time:
+Open LinkedIn Jobs searches in the built-in browser (see Outreach-Rules.md), one query at a time:
 
 `https://www.linkedin.com/jobs/search/?keywords=<url-encoded query>&location=<thesis location>&f_TPR=r604800`
 
