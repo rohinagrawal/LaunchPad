@@ -71,7 +71,7 @@ Every line should read `OK` or `WARN`. A `FAIL` names what is missing and how to
 
 Needed for LinkedIn job search, finding people and referral outreach.
 
-- Sign in to LinkedIn once in the Claude desktop app's built-in browser. The skills use it first.
+- Sign in to LinkedIn once in the Claude desktop app's built-in browser. The skills use only that browser for LinkedIn and ask you to sign in again if it ever logs out.
 - Install the Claude in Chrome extension if you want referral asks to attach your resume PDF; the built-in browser cannot upload files.
 - The skills stop at any LinkedIn login wall, security check or CAPTCHA and tell you. They never try to get past one.
 
